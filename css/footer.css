@@ -25,7 +25,23 @@ footer {
   cursor: pointer;
 }
 
+@keyframes icons-float {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
+
 .footer-bar__icons__img {
   width: 30px;
   margin-bottom: 5px;
+}
+
+.footer-bar__icons:hover img {
+  animation: 1.5s icons-float;
 }
