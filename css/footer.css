@@ -1,0 +1,31 @@
+footer {
+  position: fixed;
+  bottom: 0;
+  width: 100vw;
+  padding-top: 15px;
+  padding-bottom: 30px;
+  border-top: 1px solid #eaeaea;
+  background-color: white;
+}
+
+.footer-bar {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.footer-bar__icons {
+  font-size: 8px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin: 0 12px 0 12px;
+  cursor: pointer;
+}
+
+.footer-bar__icons__img {
+  width: 30px;
+  margin-bottom: 5px;
+}
